@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f90db6aed6ad904ca27a05597472fda, type: 3}
+  m_Name: 4_Orc
+  m_EditorClassIdentifier: 
+  <SpawnInterval>k__BackingField: 1.5
+  enemies:
+  - {fileID: 8493727537977127351, guid: 023169f463d7e0448a045089b58b8aa1, type: 3}
+  - {fileID: 8493727537977127351, guid: 023169f463d7e0448a045089b58b8aa1, type: 3}
+  - {fileID: 8493727537977127351, guid: 023169f463d7e0448a045089b58b8aa1, type: 3}
+  - {fileID: 4937265210395902452, guid: f84b6746e3a4b39488cc4ff81775d9f2, type: 3}
+  - {fileID: 4937265210395902452, guid: f84b6746e3a4b39488cc4ff81775d9f2, type: 3}
+  - {fileID: 4937265210395902452, guid: bc84a62c902e3d44fb94ba97f9dfcc3d, type: 3}
+  - {fileID: 4937265210395902452, guid: bc84a62c902e3d44fb94ba97f9dfcc3d, type: 3}
+  - {fileID: 4937265210395902452, guid: bc84a62c902e3d44fb94ba97f9dfcc3d, type: 3}
+  - {fileID: 8493727537977127351, guid: 023169f463d7e0448a045089b58b8aa1, type: 3}
+  - {fileID: 8493727537977127351, guid: 023169f463d7e0448a045089b58b8aa1, type: 3}
+  - {fileID: 8493727537977127351, guid: 023169f463d7e0448a045089b58b8aa1, type: 3}
+  - {fileID: 4937265210395902452, guid: f84b6746e3a4b39488cc4ff81775d9f2, type: 3}
+  - {fileID: 4937265210395902452, guid: f84b6746e3a4b39488cc4ff81775d9f2, type: 3}
+  - {fileID: 4937265210395902452, guid: bc84a62c902e3d44fb94ba97f9dfcc3d, type: 3}
+  - {fileID: 4937265210395902452, guid: bc84a62c902e3d44fb94ba97f9dfcc3d, type: 3}
+  - {fileID: 4937265210395902452, guid: bc84a62c902e3d44fb94ba97f9dfcc3d, type: 3}

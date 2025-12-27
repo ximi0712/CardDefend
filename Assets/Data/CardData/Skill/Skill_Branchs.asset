@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24da30ef2855e154f9ec17a4e680ae5a, type: 3}
+  m_Name: Skill_Branchs
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 3
+  <WorkingSpeed>k__BackingField: 13
+  <color>k__BackingField: {r: 0.99607843, g: 0.80784315, b: 0.90588236, a: 1}
+  <cardType>k__BackingField: 0
+  <cardName>k__BackingField: "\u8346\u68D8"
+  <cardIcon>k__BackingField: {fileID: 1291765033, guid: c67b7608604e35d42a460321e17cc075, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  <Synthesis>k__BackingField:
+  - {fileID: 11400000, guid: 7cce9e7f26e06ac42af30e6692dcaba9, type: 2}
+  - {fileID: 11400000, guid: 7cce9e7f26e06ac42af30e6692dcaba9, type: 2}
+  <Damage>k__BackingField: 11
+  <DamageType>k__BackingField: 0
+  <skillPrefab>k__BackingField: {fileID: 1265743010653492545, guid: 86ffd16f390a4f44eb5583eb994c184b, type: 3}

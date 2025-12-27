@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43c145917707be343ad07d8dddd1108d, type: 3}
+  m_Name: Arrow
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 5
+  <WorkingSpeed>k__BackingField: 3
+  <color>k__BackingField: {r: 0.78039217, g: 0.827451, b: 0.8392157, a: 1}
+  <cardType>k__BackingField: 2
+  <cardName>k__BackingField: "\u7BAD"
+  <cardIcon>k__BackingField: {fileID: 858247798, guid: be55291aae08d434db3da3b59db3ab4a, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: 618bcaeeedb303a41a3c6d7f61aaecaa, type: 2}
+  <Synthesis>k__BackingField:
+  - {fileID: 11400000, guid: 7cce9e7f26e06ac42af30e6692dcaba9, type: 2}
+  - {fileID: 11400000, guid: 5296eba6f61d06b458e0d65392428594, type: 2}
+  - {fileID: 11400000, guid: d6716dd602eaf0446846cdb4121f19d0, type: 2}
+  - {fileID: 11400000, guid: b04d9347c0283994a992988ac63244d4, type: 2}
+  - {fileID: 11400000, guid: b04d9347c0283994a992988ac63244d4, type: 2}
+  - {fileID: 11400000, guid: b04d9347c0283994a992988ac63244d4, type: 2}

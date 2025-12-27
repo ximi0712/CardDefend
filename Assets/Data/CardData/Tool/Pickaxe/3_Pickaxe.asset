@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43c145917707be343ad07d8dddd1108d, type: 3}
+  m_Name: 3_Pickaxe
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 9
+  <WorkingSpeed>k__BackingField: 1.7
+  <color>k__BackingField: {r: 0.78039217, g: 0.827451, b: 0.8392157, a: 1}
+  <cardType>k__BackingField: 2
+  <cardName>k__BackingField: "\u9550\u5B50 Lv.3"
+  <cardIcon>k__BackingField: {fileID: 418654495, guid: be55291aae08d434db3da3b59db3ab4a, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: bf82c0f321d39e44bbf47f05bc53c8e8, type: 2}
+  - {fileID: 11400000, guid: 93fb201635f7e9645a3bc999df62548c, type: 2}
+  <Synthesis>k__BackingField:
+  - {fileID: 11400000, guid: bf82c0f321d39e44bbf47f05bc53c8e8, type: 2}
+  - {fileID: 11400000, guid: bf82c0f321d39e44bbf47f05bc53c8e8, type: 2}

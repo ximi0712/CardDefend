@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44b73093b6ef4654283abd36d5d8b959, type: 3}
+  m_Name: Wood
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 1
+  <WorkingSpeed>k__BackingField: 1
+  <color>k__BackingField: {r: 0.9411765, g: 0.9372549, b: 0.8862745, a: 1}
+  <cardType>k__BackingField: 0
+  <cardName>k__BackingField: "\u6728\u68CD"
+  <cardIcon>k__BackingField: {fileID: -293499293, guid: be55291aae08d434db3da3b59db3ab4a, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: 7cce9e7f26e06ac42af30e6692dcaba9, type: 2}
+  - {fileID: 11400000, guid: 5296eba6f61d06b458e0d65392428594, type: 2}
+  - {fileID: 11400000, guid: b04d9347c0283994a992988ac63244d4, type: 2}
+  - {fileID: 11400000, guid: a2af5d877d08f42428b441eb44cfa641, type: 2}
+  <Synthesis>k__BackingField: []

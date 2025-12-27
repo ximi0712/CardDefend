@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43c145917707be343ad07d8dddd1108d, type: 3}
+  m_Name: 3_Axe
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 9
+  <WorkingSpeed>k__BackingField: 1.7
+  <color>k__BackingField: {r: 0.78039217, g: 0.827451, b: 0.8392157, a: 1}
+  <cardType>k__BackingField: 2
+  <cardName>k__BackingField: "\u65A7\u5934 Lv.3"
+  <cardIcon>k__BackingField: {fileID: -29933531, guid: be55291aae08d434db3da3b59db3ab4a, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: 769e2bfb23edcb346a11ea4863bdf35d, type: 2}
+  - {fileID: 11400000, guid: 30a6a4769fd440c42b6a15ab0ad83c2c, type: 2}
+  <Synthesis>k__BackingField:
+  - {fileID: 11400000, guid: 30a6a4769fd440c42b6a15ab0ad83c2c, type: 2}
+  - {fileID: 11400000, guid: 30a6a4769fd440c42b6a15ab0ad83c2c, type: 2}

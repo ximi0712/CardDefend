@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 601bcdbe8f2a2c04c9549008837f7189, type: 3}
+  m_Name: 2_ArcheryTower
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 10
+  <WorkingSpeed>k__BackingField: 4
+  <color>k__BackingField: {r: 0.627451, g: 0.63529414, b: 0.47843137, a: 1}
+  <cardType>k__BackingField: 1
+  <cardName>k__BackingField: "\u7BAD\u5854 Lv.2"
+  <cardIcon>k__BackingField: {fileID: -1547447441, guid: e6917f4118a344c43a545c1a82338161, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: cd09a6acadffef343b37d4b8e154b4fa, type: 2}
+  - {fileID: 11400000, guid: 9ab0742cdc5b90c4883c5f71f288dbd5, type: 2}
+  <Synthesis>k__BackingField:
+  - {fileID: 11400000, guid: d24a1ef55e3fe294c8071b3f71f03cf5, type: 2}
+  - {fileID: 11400000, guid: 9ab0742cdc5b90c4883c5f71f288dbd5, type: 2}
+  - {fileID: 11400000, guid: 9ab0742cdc5b90c4883c5f71f288dbd5, type: 2}
+  <Level>k__BackingField: 2

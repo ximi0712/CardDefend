@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24da30ef2855e154f9ec17a4e680ae5a, type: 3}
+  m_Name: Skill_StonOutCrop
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 3
+  <WorkingSpeed>k__BackingField: 15
+  <color>k__BackingField: {r: 0.99607843, g: 0.80784315, b: 0.90588236, a: 1}
+  <cardType>k__BackingField: 0
+  <cardName>k__BackingField: "\u5CA9\u7A81"
+  <cardIcon>k__BackingField: {fileID: 473964848, guid: c67b7608604e35d42a460321e17cc075, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  <Synthesis>k__BackingField:
+  - {fileID: 11400000, guid: 5296eba6f61d06b458e0d65392428594, type: 2}
+  - {fileID: 11400000, guid: 5296eba6f61d06b458e0d65392428594, type: 2}
+  - {fileID: 11400000, guid: 5296eba6f61d06b458e0d65392428594, type: 2}
+  <Damage>k__BackingField: 25
+  <DamageType>k__BackingField: 0
+  <skillPrefab>k__BackingField: {fileID: 260817117528147581, guid: d2834895229cc1247b2af6c2b9bdcd72, type: 3}

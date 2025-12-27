@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 601bcdbe8f2a2c04c9549008837f7189, type: 3}
+  m_Name: 3_MageTower
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 15
+  <WorkingSpeed>k__BackingField: 5
+  <color>k__BackingField: {r: 0.627451, g: 0.63529414, b: 0.47843137, a: 1}
+  <cardType>k__BackingField: 1
+  <cardName>k__BackingField: "\u9B54\u6CD5\u5854 Lv.3"
+  <cardIcon>k__BackingField: {fileID: 21300000, guid: ac483c4892d34264594a2593fb825ee1, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: a90a797df57e93542b5236e73219e577, type: 2}
+  - {fileID: 11400000, guid: a695aa6a2b6c88b4dbde7d6340df21ab, type: 2}
+  <Synthesis>k__BackingField:
+  - {fileID: 11400000, guid: cd09a6acadffef343b37d4b8e154b4fa, type: 2}
+  - {fileID: 11400000, guid: cd09a6acadffef343b37d4b8e154b4fa, type: 2}
+  - {fileID: 11400000, guid: 108bf5d9fd498ab4aa0c302253ffac95, type: 2}
+  <Level>k__BackingField: 3

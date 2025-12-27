@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Card
+  - FunctionArear
+  - DeadZone
+  - Enemy
+  - Solider
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1300582101
+    locked: 0
+  - name: Area
+    uniqueID: 1263120741
+    locked: 0
+  - name: Entity
+    uniqueID: 1821581611
+    locked: 0
+  - name: Card
+    uniqueID: 2455463553
+    locked: 0

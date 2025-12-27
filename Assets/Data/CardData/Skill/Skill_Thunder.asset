@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24da30ef2855e154f9ec17a4e680ae5a, type: 3}
+  m_Name: Skill_Thunder
+  m_EditorClassIdentifier: 
+  <CardValue>k__BackingField: 5
+  <WorkingSpeed>k__BackingField: 9
+  <color>k__BackingField: {r: 0.99607843, g: 0.80784315, b: 0.90588236, a: 1}
+  <cardType>k__BackingField: 0
+  <cardName>k__BackingField: "\u96F7\u7535"
+  <cardIcon>k__BackingField: {fileID: -1470902421, guid: be55291aae08d434db3da3b59db3ab4a, type: 3}
+  <CanDropCards>k__BackingField:
+  - {fileID: 11400000}
+  <Synthesis>k__BackingField: []
+  <Damage>k__BackingField: 99
+  <DamageType>k__BackingField: 1
+  <skillPrefab>k__BackingField: {fileID: 2541545942805372531, guid: 7dae7a6a4ddf66448882e5709b22382b, type: 3}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 437cba11a321d9448ba5c70f13206c80, type: 3}
+  m_Name: 10_2Pack
+  m_EditorClassIdentifier: 
+  RarityCardChance: 10
+  <Name>k__BackingField: "\u91C7\u77FF\u5361\u5305"
+  <Amount>k__BackingField: 2
+  <Icon>k__BackingField: {fileID: -251623037, guid: be55291aae08d434db3da3b59db3ab4a, type: 3}
+  <NormalCardList>k__BackingField:
+  - {fileID: 1684856444579346982, guid: 6874a59db91b6d744bf4ea89b91bdc0e, type: 3}
+  - {fileID: 6038703798906706129, guid: dda0c871d796995489522ef05ba4e768, type: 3}
+  <RarityCardList>k__BackingField:
+  - {fileID: 1684856444579346982, guid: bd2724b50ca53ad4e9f8680c35262685, type: 3}
+  - {fileID: 1684856444579346982, guid: bd2724b50ca53ad4e9f8680c35262685, type: 3}
+  - {fileID: 8140449098652137999, guid: 2a3d1f5306ff59b4b9676437e8a61808, type: 3}
